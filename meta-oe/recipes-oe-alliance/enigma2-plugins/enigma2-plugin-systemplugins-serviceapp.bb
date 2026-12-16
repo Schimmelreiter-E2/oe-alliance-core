@@ -9,8 +9,8 @@ RCONFLICTS_${PN} = "enigma2-plugin-extensions-serviceapp"
 RREPLACES_${PN} = "enigma2-plugin-extensions-serviceapp"
 
 SRCREV = "${AUTOREV}"
-SRC_URI = "git://github.com/oe-mirrors/serviceapp.git;branch=develop"
-SRC_URI_openvix = "git://github.com/OpenViX/serviceapp.git;branch=develop"
+SRC_URI = "git://github.com/oe-mirrors/serviceapp.git;protocol=https;branch=develop"
+SRC_URI_openvix = "git://github.com/OpenViX/serviceapp.git;protocol=https;branch=develop"
 
 
 S = "${WORKDIR}/git"

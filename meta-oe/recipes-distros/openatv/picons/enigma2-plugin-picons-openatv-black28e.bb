@@ -14,7 +14,7 @@ VER ="1.0"
 PR = "r1"
 
 
-SRC_URI="git://github.com/openatv-picons/enigma2-plugin-picons-openatv-black28E.git"
+SRC_URI="git://github.com/openatv-picons/enigma2-plugin-picons-openatv-black28E.git;protocol=https"
 
 S = "${WORKDIR}/git"
 

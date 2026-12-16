@@ -13,7 +13,7 @@ PKGV = "2.1+git${GITPKGV}"
 VER ="2.1"
 PR = "r7"
 
-SRC_URI="git://github.com/carlo0815/openNFR-skin.git;branch=6.5"
+SRC_URI="git://github.com/carlo0815/openNFR-skin.git;protocol=https;branch=6.5"
 
 S = "${WORKDIR}/git"
 

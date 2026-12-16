@@ -8,7 +8,7 @@ DEPENDS = "gnutls openssl gettext libtool intltool-native curl glib-2.0-native l
 
 SRCREV = "d8e60ee44f4295935bd98bf741f85ed19f5a7dfb"
 
-SRC_URI = "git://github.com/transmission/transmission.git;name=archive \
+SRC_URI = "git://github.com/transmission/transmission.git;protocol=https;name=archive \
         file://configure-kill-intl-check.patch \
         file://allow_the_rpc_server_to_listen_on_an_ipv6_address.patch \
         file://configure-allow-local-network.patch \

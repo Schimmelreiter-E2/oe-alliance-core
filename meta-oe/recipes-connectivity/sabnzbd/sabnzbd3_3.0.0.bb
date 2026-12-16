@@ -15,7 +15,7 @@ RRECOMMENDS_${PN} = "par2cmdline unrar"
 
 SRCREV = "050b925f7bebcc7388f7f075299d3a1ca10e65bd"
 
-SRC_URI = "git://github.com/sabnzbd/sabnzbd.git;branch=3.0.x \
+SRC_URI = "git://github.com/sabnzbd/sabnzbd.git;protocol=https;branch=3.0.x \
     file://sabnzbd \
     file://sabnzbd.conf \
     file://init-functions \

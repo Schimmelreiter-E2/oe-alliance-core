@@ -13,7 +13,7 @@ PV = "${IMAGE_VERSION}+gitr${SRCPV}"
 PKGV = "${IMAGE_VERSION}+gitr${GITPKGV}"
 PR = "r8"
 
-SRC_URI="git://github.com/oe-alliance/3rdparty-plugins-python3.git;branch=main"
+SRC_URI="git://github.com/oe-alliance/3rdparty-plugins-python3.git;protocol=https;branch=main"
 
 EXTRA_OECONF = " \
     BUILD_SYS=${BUILD_SYS} \
